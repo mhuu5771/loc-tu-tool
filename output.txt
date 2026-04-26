@@ -1,0 +1,2 @@
+Dòng 06: Python là ngôn ngữ lập trình tuyệt vời cho Full-stack.
+Dòng 07: Lập trình viên tại Quy Nhơn đang phát triển công cụ này.
